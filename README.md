@@ -21,6 +21,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`Test2.py`](./Test2.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/Test2.py) |
 | [`collatz.py`](./collatz.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/collatz.py) |
 | [`leibniz.py`](./leibniz.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/leibniz.py) |
+| [`liebniz-my-copy.py`](./liebniz-my-copy.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/liebniz-my-copy.py) |
 | [`main.py`](./main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/main.py) |
 | [`pyramid.py`](./pyramid.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/pyramid.py) |
 | [`untitled.py`](./untitled.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/untitled.py) |
