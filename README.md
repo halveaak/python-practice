@@ -8,6 +8,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 
 | File | |
 | --- | --- |
+| [`Average.py`](./Average.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/Average.py) |
 | [`Bmi.py`](./Bmi.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/Bmi.py) |
 | [`Circle.py`](./Circle.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/Circle.py) |
 | [`Cloudy.py`](./Cloudy.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=halveaak/python-practice/main/Cloudy.py) |
